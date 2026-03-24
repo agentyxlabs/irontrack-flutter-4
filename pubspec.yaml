@@ -1,0 +1,1 @@
+*   In your app-level `android/app/build.gradle` file, apply the Google Services plugin and add the Firebase SDK dependencies:
